@@ -29,3 +29,90 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+
+/* Home用の紫背景 */
+.bg-home {
+  background-color: #6f42c1 !important; /* 紫色 */
+  color: #ffffff !important; /* 文字色を白にして可読性を確保 */
+}
+
+.bg-event:hover,
+.nav-link.bg-event:focus {
+  background-color: #6f42c1 !important; /* 少し濃いめの紫色 */
+  color: #ffffff !important;
+}
+
+.navbar-nav .nav-item .nav-link.bg-event {
+  border-radius: 0.25rem; 
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+/* 募集掲示板用のオレンジ背景 */
+.bg-bbs {
+  background-color: #ff9800 !important; /* オレンジ */
+  color: #fff !important;
+}
+.bg-bbs:hover,
+.nav-link.bg-bbs:focus {
+  background-color: #e68900 !important; /* 少し濃いめのオレンジ */
+  color: #fff !important;
+}
+.navbar-nav .nav-item .nav-link.bg-bbs {
+  border-radius: 0.25rem;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+/* イベント用の黄色背景 */
+.bg-event {
+  background-color: #ffeb3b !important; /* 黄色 */
+  color: #212529 !important; /* Bootstrapのtext-dark相当 */
+}
+.bg-event:hover,
+.nav-link.bg-event:focus {
+  background-color: #6f42c1 !important; /* 少し濃いめの紫色 */
+  color: #ffffff !important;
+}
+.navbar-nav .nav-item .nav-link.bg-event {
+  border-radius: 0.25rem;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+/* ポスト用の黄緑背景 */
+.bg-post {
+  background-color: #8bc34a !important; /* 黄緑 */
+  color: #ffffff !important;
+}
+.bg-post:hover,
+.nav-link.bg-post:focus {
+  background-color: #7cb342 !important; /* 少し濃いめの黄緑 */
+  color: #ffffff !important;
+}
+.navbar-nav .nav-item .nav-link.bg-post {
+  border-radius: 0.25rem;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+/* マイプロフィール用の水色背景 */
+.bg-profile {
+  background-color: #0dcaf0 !important; /* 水色 (Bootstrap info 相当) */
+  color: #ffffff !important;
+}
+.bg-profile:hover,
+.nav-link.bg-profile:focus {
+  background-color: #0aa7c8 !important; /* 少し濃いめ */
+  color: #ffffff !important;
+}
+.navbar-nav .nav-item .nav-link.bg-profile {
+  border-radius: 0.25rem;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+/* ナビタブの項目間を少し空ける */
+.navbar-nav {
+  gap: 0.25rem;
+}
