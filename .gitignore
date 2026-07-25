@@ -1,6 +1,28 @@
+## Visual Studio
 .vs/
 *.suo
 *.user
 *.userosscache
-bin/
-obj/
+*.sln.docstates
+
+## Build outputs
+**/bin/
+**/obj/
+
+## Rider
+.idea/
+
+## Visual Studio Code
+.vscode/
+
+## Deploy / publish
+*.log
+*.vsix
+
+## Static web assets cache
+*.staticwebassets.*
+
+# OS files
+Thumbs.db
+.DS_Store
+
