@@ -1,0 +1,33 @@
+@{
+    ViewData["Title"] = "募集掲示板";
+}
+<h1>募集掲示板</h1>
+
+<style>
+    .button-row {
+        display: flex;
+        gap: 12px;
+        margin: 16px 0 24px 0;
+    }
+    .button-row a.btn {
+        display: inline-block;
+        padding: 10px 16px;
+        background-color: #007bff;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 4px;
+    }
+    .button-row a.btn.secondary {
+        background-color: #6c757d;
+    }
+    .button-row a.btn.full {
+        background-color: #28a745;
+    }
+</style>
+
+<div class="button-row">
+    <a asp-controller="RecruitCreate" asp-action="RecruitCreate" class="btn">募集作成</a>
+    <a asp-controller="RecruitDetail" asp-action="RecruitDetail" class="btn secondary">募集詳細</a>
+    <a asp-controller="RecruitSuggest" asp-action="RecruitSuggest" class="btn full">あなたにオススメの募集</a>
+</div>
+
