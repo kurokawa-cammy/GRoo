@@ -1,7 +1,17 @@
+using Microsoft.EntityFrameworkCore;
+using GRoo.Data;
+using GRoo.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+// DbContext (LocalDB - SQL Server)
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(connectionString));
+// Register application services
+builder.Services.AddScoped<IRecruitService, RecruitService>();
 
 var app = builder.Build();
 
